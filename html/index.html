@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/estilos.css">
+
+    <meta name="keyword" contect = "Programacion PA_3">
+    <meta name="author" content="Bendezu Vizarreta Danny Fernando">
+    <title>PA_3 Bendezu</title>
+</head>
+<body>
+    <h1>Tienda Acuática</h1>
+    <div class="productos">
+        <div class="producto" data-id="1">
+            <h3>Ick Guard</h3>
+            <h4>Elimina rápidamente la enfermedad de los puntos blancos en los peces de agua dulce</h4>
+            <img src="https://tetra.la/wp-content/uploads/2022/07/Medicina-ick-guard-3-8.png" alt="Producto 1">
+            <p>Precio: S/100.00</p>
+            <button class="agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto" data-id="2">
+            <h3>Koi Vibrance</h3>
+            <h4>Una dieta altamente nutritiva que hace resaltar los rojos y amarillos vibrantes en los peces Koi y Goldfish</h4>
+            <img src="https://tetra.la/wp-content/uploads/2021/06/47.1-Koi-vibrance.png" alt="Producto 2">
+            <p>Precio: S/30.00</p>
+            <button class="agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto" data-id="3">
+            <h3>Kit de Acuario Tetra Connect 28G</h3>
+            <h4>Acuario controlado: el kit viene con alimentador de acuario controlado por Wi-Fi y barras de luz RGB controladas por Wi-Fi para un control conveniente a través de su smartphone (requiere LAN Wi-Fi en casa)</h4>
+            <img src="https://tetra.la/wp-content/uploads/2022/07/kit-de-acuario-tetra-connect-2-8.png" alt="Producto 3">
+            <p>Precio: S/500.00</p>
+            <button class="agregar-carrito">Agregar al carrito</button>
+        </div>
+    </div>
+    <div class="carrito">
+        <h2>Carrito de Compras</h2>
+        <ul id="lista-carrito"></ul>
+        <p>Total: S/<span id="total-carrito">0.00</span></p>
+        <button id="vaciar-carrito">Vaciar Carrito</button>
+    </div>
+    <script src="../js/codigo.js"></script>
+</body>
+</html>
